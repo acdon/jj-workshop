@@ -1,10 +1,4 @@
-Follow the instructions in the Google Slide
-
-Make some changes to this file.
-
-Maybe fill this out?
-
-* The best operating system is ______
-* The best text editor is ______
-* The best kind of phone is _______
-* The best superhero is ___________
+* The worst operating system is the one you're stuck with
+* The best text editor is the one you're productive in
+* The best kind of phone is no phone
+* The best superhero is the one saving you
